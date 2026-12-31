@@ -1,0 +1,6 @@
+KEY: J43X5OQ86C4W
+VALID FROM: 2027-01-01
+VALID UNTIL: 2027-01-02
+VALID FOR: 1 day(s)
+
+Please use this key within the validity period.

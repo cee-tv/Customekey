@@ -1,0 +1,6 @@
+KEY: JBW0AFUEPH3Z
+VALID FROM: 2027-01-02
+VALID UNTIL: 2027-01-03
+VALID FOR: 1 day(s)
+
+Please use this key within the validity period.
